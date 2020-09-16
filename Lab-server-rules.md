@@ -26,17 +26,17 @@ General directories you can use are (just a quick overview):
 * Scratch/ `#this folder is for data currently analysed (for temporary data) (on SSD)`
 * Projects/ `#for organization of (half) finished projects`
   * {project_name}/data/ #raw and processed data
-* * {project_name}/results/ #analysed data
-* * {project_name}/scripts/ #your (custom) scripts
-* * {project_name}/final/ #contains all data for publication
-* * github/ #contains scripts/ #data for publication
+  * {project_name}/results/ #analysed data
+  * {project_name}/scripts/ #your (custom) scripts
+  * {project_name}/final/ #contains all data for publication
+  * github/ #contains scripts/ #data for publication
 
 ## Software folders
 Directory organization within the Software/ folder (all located on SSD):
 
 * QC/ #contains programs for QC of reads and genomes
 * Assembly/ #contains programs for genome and transcriptome assembly
-* * subfolders may be e.g. polishing/ etc
+  * subfolders may be e.g. polishing/ etc
 * Annotation/ # contains programs for genome and transcriptome annotation
 * Repeats/ #contains programs to detect and annotate repeats (TEs)
 * Aligner/ #contains programs for mapping
