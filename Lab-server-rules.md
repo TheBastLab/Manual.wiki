@@ -25,7 +25,7 @@ General directories you can use are (just a quick overview):
 * Data/ `#for e.g. raw genomic data and other important data to keep`
 * Scratch/ `#this folder is for data currently analysed (for temporary data) (on SSD)`
 * Projects/ `#for organization of (half) finished projects`
-* * {project_name}/data/ #raw and processed data
+  * {project_name}/data/ #raw and processed data
 * * {project_name}/results/ #analysed data
 * * {project_name}/scripts/ #your (custom) scripts
 * * {project_name}/final/ #contains all data for publication
